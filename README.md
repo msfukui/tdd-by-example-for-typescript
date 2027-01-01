@@ -1,4 +1,3 @@
-[![Build Status](https://travis-ci.org/msfukui/tdd-by-example-for-typescript.svg?branch=master)](https://travis-ci.org/msfukui/tdd-by-example-for-typescript)
 [![Maintainability](https://api.codeclimate.com/v1/badges/ef52791cd6eeb719e939/maintainability)](https://codeclimate.com/github/msfukui/tdd-by-example-for-typescript/maintainability)
 [![Test Coverage](https://api.codeclimate.com/v1/badges/ef52791cd6eeb719e939/test_coverage)](https://codeclimate.com/github/msfukui/tdd-by-example-for-typescript/test_coverage)
 
@@ -8,13 +7,10 @@
 
 ## Setup
 
-事前に node.js はセットアップしているものとして。
+Node.js 24 と npm 11 で動作確認しました。リポジトリのルートで次のコマンドを実行してください。
 
 ```
-$ npm init
-...
-$ npm install --save-dev typescript tslint mocha power-assert espower-typescript @types/node @types/mocha
-...
+$ npm ci --ignore-scripts
 ```
 
 ## A test sample
